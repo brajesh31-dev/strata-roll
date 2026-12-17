@@ -1,0 +1,27 @@
+{
+  "name": "@brajesh31-dev/contact-grid",
+  "version": "1.0.0",
+  "description": "A continuously tiled Canvas 2D contact sheet with anchor-preserving zoom.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/strata-roll.git",
+    "directory": "contact-grid"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./contact.css": "./contact.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "index.js",
+    "contact.css",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
