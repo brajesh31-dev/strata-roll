@@ -1,0 +1,19 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {wrap,offset,dragStep} from '../vertical-gallery/index.js';
+test('wrapping uses the first and last real frames',()=>{
+ assert.equal(wrap(-1,7),6);
+ assert.equal(wrap(7,7),0);
+ assert.equal(wrap(1,0),-1);
+ assert.equal(wrap(0.4,7),-1);
+});
+test('offsets keep adjacent frames around the center across the seam',()=>{
+ assert.equal(offset(6,0,7),-1);
+ assert.equal(offset(0,6,7),1);
+ assert.equal(offset(3,3,7),0);
+});
+test('a short drag does not change selection',()=>{
+ assert.equal(dragStep(47),0);
+ assert.equal(dragStep(-70),1);
+ assert.equal(dragStep(55),-1);
+});
