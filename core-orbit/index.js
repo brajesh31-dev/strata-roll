@@ -14,6 +14,14 @@ export class CoreOrbit extends (globalThis.HTMLElement??class {}){
   this.#plates=[...(this.#stage?.querySelectorAll('[data-plate]')??[])];
   if(!this.#plates.length||!this.#dialog)return;
   this.#abort=new AbortController();const {signal}=this.#abort;
+  if(this.#plates.length===12){
+    this.#plates.forEach(original=>{
+      const copy=original.cloneNode(true);
+      copy.dataset.repeatedPlate='';
+      this.#stage.append(copy);
+    });
+    this.#plates=[...this.#stage.querySelectorAll('[data-plate]')];
+  }
   const on=(el,t,f,o={})=>el.addEventListener(t,f,{signal,...o});
   this.#motion=matchMedia('(prefers-reduced-motion: reduce)');
   this.#plates.forEach((b,i)=>on(b,'click',()=>{if(performance.now()>=this.#suppress)this.#inspect(i,b)}));
@@ -47,7 +55,7 @@ export class CoreOrbit extends (globalThis.HTMLElement??class {}){
   this.#resize=new ResizeObserver(()=>this.#draw());this.#resize.observe(this.#stage);
   this.#sync();this.#draw();
  }
- disconnectedCallback(){this.#obs?.disconnect();this.#resize?.disconnect();this.#abort?.abort();this.#abort=undefined;cancelAnimationFrame(this.#raf);this.#raf=0}
+ disconnectedCallback(){this.#stage?.querySelectorAll('[data-repeated-plate]').forEach(node=>node.remove());this.#obs?.disconnect();this.#resize?.disconnect();this.#abort?.abort();this.#abort=undefined;cancelAnimationFrame(this.#raf);this.#raf=0}
  #sync(){const b=this.querySelector('[data-core-action=pause]');b.hidden=this.#motion.matches;b.textContent=this.#playing?'Pause drift':'Resume drift'}
  #setPlaying(on){this.#playing=on;this.#sync();this.#queue()}
  #queue(){cancelAnimationFrame(this.#raf);this.#raf=0;this.#time=0;if(this.hasAttribute('autoplay')&&this.#playing&&this.#visible&&!document.hidden&&!this.#motion.matches){this.#raf=requestAnimationFrame(this.#frame)}}
