@@ -30,7 +30,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html site.css site.js llms.txt _site/
-          cp -R vertical-gallery specimen-desk outcrop-layout core-orbit _site/
+          cp -R vertical-gallery specimen-desk outcrop-layout core-orbit drift-atlas _site/
           printf '%s\n' "$GITHUB_SHA" > _site/revision.txt
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v5
