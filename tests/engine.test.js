@@ -17,3 +17,9 @@ test('a short drag does not change selection',()=>{
  assert.equal(dragStep(-70),1);
  assert.equal(dragStep(55),-1);
 });
+import {matchingCategory} from '../outcrop-layout/index.js';
+test('category filtering preserves explicit matching',()=>{
+ assert.equal(matchingCategory('all','fold'),true);
+ assert.equal(matchingCategory('fault','fold'),false);
+ assert.equal(matchingCategory('fault','fault'),true);
+});
