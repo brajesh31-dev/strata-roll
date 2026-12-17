@@ -1,11 +1,27 @@
 {
- "name": "@brajesh31-dev/core-orbit",
- "version": "1.0.0",
- "description": "A spatial media tunnel with a depth projection and a plate viewer.",
- "type": "module",
- "license": "MIT",
- "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/strata-roll.git","directory":"core-orbit"},
- "exports":{".":"./index.js","./orbit.css":"./orbit.css"},
- "files":["index.js","orbit.css","README.md","LICENSE"],
- "publishConfig":{"registry":"https://npm.pkg.github.com"}
+  "name": "@brajesh31-dev/core-orbit",
+  "version": "1.0.0",
+  "description": "A spatial media tunnel with a depth projection and a plate viewer.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/strata-roll.git",
+    "directory": "core-orbit"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./orbit.css": "./orbit.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "index.js",
+    "orbit.css",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }
