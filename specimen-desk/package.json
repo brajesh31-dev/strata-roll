@@ -1,0 +1,11 @@
+{
+ "name": "@brajesh31-dev/specimen-desk",
+ "version": "1.0.0",
+ "description": "A thumbnail-synced product gallery with a zoom and pan viewer.",
+ "type": "module",
+ "license": "MIT",
+ "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/strata-roll.git","directory":"specimen-desk"},
+ "exports":{".":"./index.js","./desk.css":"./desk.css"},
+ "files":["index.js","desk.css","README.md","LICENSE"],
+ "publishConfig":{"registry":"https://npm.pkg.github.com"}
+}
