@@ -1,0 +1,17 @@
+name: Bug report
+description: Report an issue with a component, package or demo.
+title: "[Bug]: "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Component, version and browser
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: What did you do, and what happened?
+      description: Include a small example and expected behavior. Do not include private data.
+    validations:
+      required: true
