@@ -83,8 +83,9 @@ export class VerticalGallery extends (globalThis.HTMLElement??class {}){
    this.#intersection=new IntersectionObserver(([entry])=>{this.#visible=entry.isIntersecting;this.#queue()},{threshold:.55});
    this.#intersection.observe(this.#viewport);
    this.#select(this.#active,'initial');this.#syncControl();
+   requestAnimationFrame(()=>{if(this.isConnected)this.setAttribute('data-ready','')});
  }
- disconnectedCallback(){clearTimeout(this.#timer);this.#intersection?.disconnect();this.#abort?.abort();this.#abort=undefined}
+ disconnectedCallback(){this.removeAttribute('data-ready');clearTimeout(this.#timer);this.#intersection?.disconnect();this.#abort?.abort();this.#abort=undefined}
  setTour(running){this.#tour=Boolean(running);this.#syncControl();this.#queue()}
  #syncControl(){
    const b=this.querySelector('[data-gallery-action=pause]');
