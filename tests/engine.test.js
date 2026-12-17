@@ -36,3 +36,9 @@ test('negative grid coordinates wrap to real atlas plates',()=>{
  assert.equal(atlasTile(8,-3,9),8);
  assert.notEqual(atlasTile(1,1,9),atlasTile(1,2,9));
 });
+import {anchoredZoom} from '../contact-grid/index.js';
+test('contact zoom keeps the world position under the pointer',()=>{
+ const anchor=320,fromScale=1.2,toScale=2.05,oldPan=-40;
+ const next=anchoredZoom(oldPan,anchor,fromScale,toScale);
+ assert.ok(Math.abs((anchor-next)/toScale-(anchor-oldPan)/fromScale)<1e-10);
+});
