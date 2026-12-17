@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vertical Gallery · Strata Roll</title><link rel="stylesheet" href="../site.css"><link rel="stylesheet" href="gallery.css"><script type="module" src="demo.js"></script></head>
+<body><header class="site"><a href="../">Back to Strata Roll</a><span class="label">01 / Vertical Gallery</span></header>
+<main class="full"><vertical-gallery start="2" autoplay aria-label="Mineral field gallery" role="region">
+<nav data-rail aria-label="Photograph index"><p>Mineral field index</p><button type="button" data-index>Red Fins</button>
+<button type="button" data-index>Blue Shelf</button>
+<button type="button" data-index aria-current="true">Black Columns</button>
+<button type="button" data-index>Salt Basins</button>
+<button type="button" data-index>White Cut</button>
+<button type="button" data-index>Green Fault</button>
+<button type="button" data-index>Violet Edge</button><output data-current aria-label="Selected photograph number">03 / 07</output></nav>
+<div data-viewport tabindex="0" aria-label="Photo reel: scroll, drag or use arrow keys"><figure data-frame data-title="Red Fins" data-description="Wind cut the soft sandstone into long, parallel blades."><span data-marker aria-hidden="true">(01)</span><button type="button" aria-label="View Red Fins"><img draggable="false" src="assets/red-fins.webp" width="1080" height="540" alt="Red Fins"></button></figure>
+<figure data-frame data-title="Blue Shelf" data-description="Air and pale light trace the folded edge of a frozen shelf."><span data-marker aria-hidden="true">(02)</span><button type="button" aria-label="View Blue Shelf"><img draggable="false" src="assets/blue-shelf.webp" width="1080" height="540" alt="Blue Shelf"></button></figure>
+<figure data-frame data-title="Black Columns" data-description="Cooling basalt marks a repeating seam where the land meets silver water."><span data-marker aria-hidden="true">(03)</span><button type="button" aria-label="View Black Columns"><img draggable="false" src="assets/black-columns.webp" width="1080" height="540" alt="Black Columns"></button></figure>
+<figure data-frame data-title="Salt Basins" data-description="Thin sheets of mineral water find the lowest terraces."><span data-marker aria-hidden="true">(04)</span><button type="button" aria-label="View Salt Basins"><img draggable="false" src="assets/salt-basins.webp" width="1080" height="540" alt="Salt Basins"></button></figure>
+<figure data-frame data-title="White Cut" data-description="One clean quarry block stands out against veined marble."><span data-marker aria-hidden="true">(05)</span><button type="button" aria-label="View White Cut"><img draggable="false" src="assets/white-cut.webp" width="1080" height="540" alt="White Cut"></button></figure>
+<figure data-frame data-title="Green Fault" data-description="Serpentine holds a cool olive color on the shaded face."><span data-marker aria-hidden="true">(06)</span><button type="button" aria-label="View Green Fault"><img draggable="false" src="assets/green-fault.webp" width="1080" height="540" alt="Green Fault"></button></figure>
+<figure data-frame data-title="Violet Edge" data-description="Weathered pink granite holds the last muted color of the day."><span data-marker aria-hidden="true">(07)</span><button type="button" aria-label="View Violet Edge"><img draggable="false" src="assets/violet-edge.webp" width="1080" height="540" alt="Violet Edge"></button></figure></div>
+<button data-gallery-action="pause" type="button">Pause autoplay</button>
+<dialog aria-labelledby="gallery-viewer-title">
+<header><span data-dialog-counter></span><button type="button" data-gallery-action="close" autofocus>Close ×</button></header>
+<button type="button" data-gallery-action="previous" aria-label="Previous image">← Prev</button>
+<div data-dialog-media></div>
+<button type="button" data-gallery-action="next" aria-label="Next image">Next →</button>
+<div data-dialog-copy><h2 id="gallery-viewer-title" data-dialog-title></h2><p data-dialog-description></p></div>
+</dialog></vertical-gallery></main></body></html>
