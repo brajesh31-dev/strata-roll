@@ -23,3 +23,10 @@ test('category filtering preserves explicit matching',()=>{
  assert.equal(matchingCategory('fault','fold'),false);
  assert.equal(matchingCategory('fault','fault'),true);
 });
+import {projectPlate} from '../core-orbit/index.js';
+test('depth projection returns bounded finite scale and alpha',()=>{
+ const a=projectPlate(7,1.5,1000,450,12);
+ assert.ok([a.x,a.y,a.angle,a.scale].every(Number.isFinite));
+ assert.ok(a.alpha>=0&&a.alpha<=1);
+ assert.notEqual(a.x,projectPlate(7,1.61,1000,450,12).x);
+});
