@@ -84,4 +84,21 @@ with sync_playwright() as p:
     expect(dlg.get_by_role('heading',name='Rift Step')).to_be_visible()
     out.keyboard.press('Escape')
     expect(widget.get_by_role('button',name='Open Fault Window')).to_be_focused()
+    spin=browser.new_page(viewport={'width':1360,'height':900},reduced_motion='reduce')
+    spin.goto(root+'/core-orbit/full.html')
+    orbit=spin.locator('core-orbit')
+    sample=orbit.locator('[data-plate]').first
+    before=sample.get_attribute('style')
+    orbit.get_by_role('button',name='Forward').click()
+    assert sample.get_attribute('style')!=before
+    origin=orbit.locator('[data-orbit-stage]').bounding_box()
+    start=sample.get_attribute('style')
+    x,y=origin['x']+origin['width']*.5,origin['y']+origin['height']*.55
+    spin.mouse.move(x,y); spin.mouse.down(); spin.mouse.move(x+110,y,steps=6);spin.mouse.up()
+    assert sample.get_attribute('style')!=start
+    expect(orbit.get_by_role('dialog')).not_to_be_visible()
+    orbit.get_by_role('button',name='Inspect Copper Seam').click()
+    expect(orbit.get_by_role('dialog').get_by_role('heading',name='Copper Seam')).to_be_visible()
+    spin.keyboard.press('Escape')
+    expect(orbit.get_by_role('button',name='Inspect Copper Seam')).to_be_focused()
     print('Verified the 7 images, wheel, drag, indexes, keyboard wrap, viewer, focus, touch, and inline autoplay.')
