@@ -29,3 +29,22 @@ outcrop-layout [data-outcrop-thumbnails] img{width:100%;height:100%;object-fit:c
 .outcrop-hero p:not(.label){color:#566658}
 .embed .outcrop-hero{display:none}
 .embed .outcrop-page{padding:11px 0;width:calc(100% - 24px)}
+.outcrop-page{background:#0b0c0f;color:#f6f6f2;padding:14px;border-radius:12px}
+.outcrop-hero h1{font:650 clamp(2.7rem,6vw,5.5rem)/.92 system-ui;letter-spacing:-.07em}
+.outcrop-hero p:not(.label),.outcrop-hero .label{color:#c8c9cd}
+outcrop-layout{color:#f1f1f4}
+outcrop-layout button{border-color:#45464c;background:#212229;color:#efefee}
+outcrop-layout button[aria-pressed=true]{background:#f3d341;color:#111;border-color:#f3d341}
+outcrop-layout [data-piece] button{background:#17181c;border-radius:3px}
+outcrop-layout [data-piece] span{background:#14151add;color:#fff}
+outcrop-layout dialog{background:#111217;color:#f8f7f5}
+outcrop-layout [data-outcrop-note]{color:#c6c7cd}
+outcrop-layout [data-outcrop-grid]{position:relative;isolation:isolate}
+outcrop-layout .editorial-lockup{display:none}
+.embed outcrop-layout .editorial-lockup{display:block;position:absolute;z-index:5;left:50%;top:48%;transform:translate(-50%,-50%);padding:.38em .6em;border:1px solid #ffffff44;border-radius:2em;background:#131315aa;backdrop-filter:blur(9px);color:#fff;font:400 clamp(1.25rem,5.6vw,3.9rem)/1.1 system-ui,sans-serif;letter-spacing:-.035em;white-space:nowrap;pointer-events:none;animation:editorial-title-away 4s forwards}
+.embed outcrop-layout:hover .editorial-lockup,.embed outcrop-layout:focus-within .editorial-lockup{opacity:0!important}
+@keyframes editorial-title-away{0%,52%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.embed outcrop-layout .editorial-lockup{display:none;animation:none}}
+outcrop-layout [data-outcrop-grid]{grid-auto-rows:minmax(67px,9vw)}
+outcrop-layout [data-piece][data-title="Court Yellow"] img{object-position:50% 56%}
+@media(max-width:645px){outcrop-layout [data-outcrop-grid]{grid-auto-rows:65px}}
