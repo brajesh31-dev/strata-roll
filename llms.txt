@@ -1,0 +1,4 @@
+# Strata Roll
+> Browser-native gallery components and interactive demos.
+- [Vertical Gallery](vertical-gallery/README.md): standalone module, CSS, wheel, drag, keyboard and modal APIs.
+- [Gallery](https://brajesh31-dev.github.io/strata-roll/): interactive previews.
