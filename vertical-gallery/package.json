@@ -1,11 +1,27 @@
 {
- "name": "@brajesh31-dev/vertical-gallery",
- "version": "1.0.0",
- "description": "A browser-native indexed vertical media gallery with a modal viewer.",
- "type": "module",
- "license": "MIT",
- "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/strata-roll.git","directory":"vertical-gallery"},
- "exports":{".":"./index.js","./gallery.css":"./gallery.css"},
- "files":["index.js","gallery.css","README.md","LICENSE"],
- "publishConfig":{"registry":"https://npm.pkg.github.com"}
+  "name": "@brajesh31-dev/vertical-gallery",
+  "version": "1.0.0",
+  "description": "A browser-native indexed vertical media gallery with a modal viewer.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/strata-roll.git",
+    "directory": "vertical-gallery"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./gallery.css": "./gallery.css",
+    "./assets/*": "./assets/*"
+  },
+  "files": [
+    "index.js",
+    "gallery.css",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }
