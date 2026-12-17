@@ -4,3 +4,4 @@
 - [Gallery](https://brajesh31-dev.github.io/strata-roll/): interactive previews.
 - [Specimen Desk](specimen-desk/README.md): thumbnail-synced product photo viewer.
 - [Outcrop Layout](outcrop-layout/README.md): filterable irregular plate grid and a detail viewer.
+- [Core Orbit](core-orbit/README.md): projected media tunnel with drag and an accessible index.
