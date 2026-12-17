@@ -30,3 +30,9 @@ test('depth projection returns bounded finite scale and alpha',()=>{
  assert.ok(a.alpha>=0&&a.alpha<=1);
  assert.notEqual(a.x,projectPlate(7,1.61,1000,450,12).x);
 });
+import {atlasTile} from '../drift-atlas/index.js';
+test('negative grid coordinates wrap to real atlas plates',()=>{
+ assert.equal(atlasTile(-1,0,9),8);
+ assert.equal(atlasTile(8,-3,9),8);
+ assert.notEqual(atlasTile(1,1,9),atlasTile(1,2,9));
+});
