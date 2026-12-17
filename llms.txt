@@ -6,3 +6,5 @@
 - [Outcrop Layout](outcrop-layout/README.md): filterable irregular plate grid and a detail viewer.
 - [Core Orbit](core-orbit/README.md): projected media tunnel with drag and an accessible index.
 - [Drift Atlas](drift-atlas/README.md): bounded infinite tiles, pan inertia and a side detail panel.
+- [Contact Grid](contact-grid/README.md): photographic contact sheet and pointer-anchored zoom.
+- [Collection install guide](docs/COLLECTION-RELEASE.md): npm-compatible GitHub Packages and offline downloads.
