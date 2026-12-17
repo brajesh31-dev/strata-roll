@@ -1,0 +1,11 @@
+{
+ "name": "@brajesh31-dev/drift-atlas",
+ "version": "1.0.0",
+ "description": "An infinite atlas with inertial pan, edge drift and detail panels.",
+ "type": "module",
+ "license": "MIT",
+ "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/strata-roll.git","directory":"drift-atlas"},
+ "exports":{".":"./index.js","./atlas.css":"./atlas.css"},
+ "files":["index.js","atlas.css","README.md","LICENSE"],
+ "publishConfig":{"registry":"https://npm.pkg.github.com"}
+}
