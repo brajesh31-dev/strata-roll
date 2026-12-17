@@ -101,4 +101,23 @@ with sync_playwright() as p:
     expect(orbit.get_by_role('dialog').get_by_role('heading',name='Copper Seam')).to_be_visible()
     spin.keyboard.press('Escape')
     expect(orbit.get_by_role('button',name='Inspect Copper Seam')).to_be_focused()
+    atlas=browser.new_page(viewport={'width':1360,'height':900},reduced_motion='reduce')
+    atlas.goto(root+'/drift-atlas/full.html')
+    drift=atlas.locator('drift-atlas')
+    grid=drift.locator('[data-atlas-stage]')
+    initial=drift.locator('[data-atlas-tile]').count()
+    assert 20 < initial < 120
+    box=grid.bounding_box()
+    ax,ay=box['x']+box['width']/2,box['y']+box['height']/2
+    atlas.mouse.move(ax,ay);atlas.mouse.down();atlas.mouse.move(ax+170,ay-110,steps=7);atlas.mouse.up()
+    pos=drift.evaluate('(n)=>n.pan')
+    assert pos['x']>100 and pos['y']<-70
+    assert drift.locator('[data-atlas-tile]').count()==initial
+    expect(drift.get_by_role('dialog')).not_to_be_visible()
+    grid.press('ArrowDown')
+    assert drift.evaluate('(n)=>n.pan')['y']<pos['y']
+    drift.get_by_role('button',name='Inspect Blue Section').click()
+    expect(drift.get_by_role('dialog').get_by_role('heading',name='Blue Section')).to_be_visible()
+    atlas.keyboard.press('Escape')
+    expect(drift.get_by_role('button',name='Inspect Blue Section')).to_be_focused()
     print('Verified the 7 images, wheel, drag, indexes, keyboard wrap, viewer, focus, touch, and inline autoplay.')
