@@ -24,3 +24,4 @@ header.site a{color:inherit;text-decoration:none;font-weight:700}
 @media(max-width:690px){header.site,main.site{width:calc(100% - 20px)}.card iframe{height:436px}.embed .full vertical-gallery{min-height:100dvh}.embed .full vertical-gallery [data-viewport]{height:calc(100dvh - 38px)}}
 .card iframe.desk-preview{height:clamp(280px,52vw,580px)}
 .card iframe.outcrop-preview{height:clamp(432px,50vw,677px)}
+.card iframe.core-preview{height:clamp(415px,49vw,653px)}
