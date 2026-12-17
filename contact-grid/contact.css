@@ -1,0 +1,10 @@
+contact-grid{display:block;width:min(100%,1080px);margin:auto}
+contact-grid canvas{width:100%;height:clamp(290px,43vw,530px);display:block;border:1px solid #d8dcce;border-radius:14px;background:#f1f0e3;cursor:grab;touch-action:none}
+contact-grid canvas:active{cursor:grabbing}
+contact-grid canvas:focus-visible,contact-grid button:focus-visible{outline:2px solid #875630;outline-offset:2px}
+contact-grid [data-contact-controls]{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:10px}
+contact-grid button{border:1px solid #d9dece;border-radius:30px;background:#fbfbef;color:#394b40;font:650 .76rem system-ui;padding:6px 11px;cursor:pointer}
+contact-grid output{font:.69rem ui-monospace,monospace;color:#526255;margin-left:auto}
+.contact-head{width:min(100%,1080px);margin:auto;padding:33px 0 14px}.contact-head h1{font:400 clamp(3rem,6vw,6rem)/.88 Georgia,serif;letter-spacing:-.07em;margin:5px 0 12px}.contact-head p:not(.label){color:#536357}
+.embed .contact-head{display:none}.embed .contact-page{width:calc(100% - 20px);padding:8px 0 12px}
+contact-grid canvas{background:#050505;border-color:#121212;border-radius:4px}
