@@ -17,3 +17,8 @@ drift-atlas dialog img{width:100%;max-height:53dvh;object-fit:cover;margin-top:1
 .embed .atlas-head{display:none}.embed .atlas-page{width:calc(100% - 20px);padding:8px 0 12px}
 @media(max-width:640px){drift-atlas [data-atlas-tile]{padding:9px}}
 @media(prefers-reduced-motion:reduce){drift-atlas [data-atlas-tile] img{transition:none;transform:none!important}}
+drift-atlas [data-atlas-stage]{background:#fff;border-color:#eaeaea}
+drift-atlas [data-atlas-tile]{padding:20px}
+drift-atlas [data-atlas-tile] img{border-radius:1px;box-shadow:none}
+drift-atlas dialog{background:#fff;color:#181818;border-color:#ededed}
+drift-atlas dialog::backdrop{background:#ffffff90}
