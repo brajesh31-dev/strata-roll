@@ -5,3 +5,4 @@
 - [Specimen Desk](specimen-desk/README.md): thumbnail-synced product photo viewer.
 - [Outcrop Layout](outcrop-layout/README.md): filterable irregular plate grid and a detail viewer.
 - [Core Orbit](core-orbit/README.md): projected media tunnel with drag and an accessible index.
+- [Drift Atlas](drift-atlas/README.md): bounded infinite tiles, pan inertia and a side detail panel.
