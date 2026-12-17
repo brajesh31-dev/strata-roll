@@ -1,0 +1,11 @@
+{
+ "name": "@brajesh31-dev/outcrop-layout",
+ "version": "1.0.0",
+ "description": "An editorial filterable scatter grid with a plate viewer.",
+ "type": "module",
+ "license": "MIT",
+ "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/strata-roll.git","directory":"outcrop-layout"},
+ "exports":{".":"./index.js","./layout.css":"./layout.css"},
+ "files":["index.js","layout.css","README.md","LICENSE"],
+ "publishConfig":{"registry":"https://npm.pkg.github.com"}
+}
