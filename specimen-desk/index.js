@@ -67,7 +67,7 @@ export class SpecimenDesk extends (globalThis.HTMLElement??class {}){
  #show(i,source){
    if(i===this.#current&&source!=='initial')return;
    this.#current=i;const b=this.#buttons[i], image=b.querySelector('img');
-   this.#stage.src=image.currentSrc||image.src;this.#stage.alt=image.alt;
+   this.#stage.src=b.dataset.stage||image.currentSrc||image.src;this.#stage.alt=image.alt;this.#stage.toggleAttribute('data-wide',Boolean(b.dataset.stage));
    this.#buttons.forEach((node,index)=>node.setAttribute('aria-current',String(i===index)));
    this.querySelector('[data-desk-counter]').textContent=this.#number();
    if(this.#viewer.open)this.#renderViewer();
