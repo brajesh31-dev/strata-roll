@@ -11,6 +11,8 @@ with sync_playwright() as p:
     expect(gallery).to_have_css('background-color','rgb(255, 255, 255)')
     active=gallery.locator('figure[data-active]')
     expect(active).to_have_attribute('data-title','Blue Signal')
+    expect(gallery).to_have_attribute('data-ready','')
+    assert gallery.locator('figure[data-distance="2"],figure[data-distance="3"]').evaluate_all('(z)=>z.every(n=>getComputedStyle(n).opacity==="0")')
     assert gallery.locator('[data-frame] img').evaluate_all('(imgs)=>imgs.length===7&&imgs.every(i=>i.complete&&i.naturalWidth===1080)')
     rail=gallery.get_by_role('navigation')
     rail.get_by_role('button',name='Red Bloom').click()
