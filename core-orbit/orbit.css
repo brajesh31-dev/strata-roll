@@ -1,0 +1,21 @@
+core-orbit{display:block;width:min(100%,1110px);margin:auto}
+core-orbit [data-orbit-stage]{aspect-ratio:1.9;min-height:298px;position:relative;overflow:hidden;isolation:isolate;touch-action:pan-y;cursor:grab;
+background:radial-gradient(circle at 50% 54%,#fafaf2 0%,#eeeee0 34%,#e1e4d5 100%);border-radius:16px;border:1px solid #dbddd0}
+core-orbit [data-orbit-stage]:active{cursor:grabbing}
+core-orbit [data-orbit-stage]:focus-visible,core-orbit button:focus-visible{outline:2px solid #8a5233;outline-offset:-2px}
+core-orbit [data-ring]{position:absolute;left:50%;top:50%;width:54%;height:74%;border:1px solid #a5af9a;border-radius:50%;transform:translate(-50%,-50%);opacity:.32;pointer-events:none}
+core-orbit [data-ring]:nth-child(2){width:38%;height:50%;opacity:.21}
+core-orbit [data-orbit-label]{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#536252;font:.62rem ui-monospace,monospace;letter-spacing:.12em;pointer-events:none}
+core-orbit button[data-plate]{position:absolute;top:50%;left:50%;width:clamp(38px,7.4vw,88px);aspect-ratio:1.4;border:0;padding:0;cursor:pointer;background:transparent;transform-origin:center;will-change:transform,opacity}
+core-orbit [data-art]{display:block;width:100%;height:100%;aspect-ratio:1.4;object-fit:cover;border:1px solid #303b322c;border-radius:2px;box-shadow:0 7px 13px #25392b30}
+core-orbit [data-orbit-controls],core-orbit [data-orbit-index]{margin-top:7px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+core-orbit button:not([data-plate]){border:1px solid #d7dcce;border-radius:25px;background:#fcfcf1;color:#344638;padding:6px 10px;font:650 .72rem system-ui,sans-serif;cursor:pointer}
+core-orbit [data-orbit-index] button{font:.62rem ui-monospace,monospace;padding:4px 8px}
+core-orbit dialog{background:#fbfaee;color:#273728;width:min(92vw,545px);padding:18px;border:1px solid #d5dbca;border-radius:17px}
+core-orbit dialog::backdrop{background:#30403499}
+core-orbit dialog header{display:flex;justify-content:flex-end;margin-bottom:8px}
+core-orbit [data-core-art]{display:block;width:100%;height:auto}
+core-orbit [data-core-title]{font:400 2rem Georgia,serif;letter-spacing:-.05em;margin:.5em 0 .1em}
+core-orbit [data-core-note]{color:#536252}
+.core-page{padding-bottom:15px}.core-hero{width:min(100%,1110px);margin:auto;padding:30px 0 12px}.core-hero h1{font:400 clamp(3rem,6vw,6rem)/.88 Georgia,serif;letter-spacing:-.07em;margin:5px 0 12px}.core-hero p:not(.label){color:#546254}
+.embed .core-hero{display:none}.embed .core-page{width:calc(100% - 22px);padding-top:9px}
