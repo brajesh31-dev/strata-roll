@@ -49,3 +49,5 @@ vertical-gallery figure[data-frame]{width:min(79%,950px);opacity:.82;transform:t
 vertical-gallery figure[data-active]{opacity:1;transform:translate(-50%,calc(-50% + var(--drag,0px))) scale(1)}
 vertical-gallery dialog,vertical-gallery dialog::backdrop{background:#fff;color:#111}
 @media(max-width:690px){vertical-gallery [data-viewport]{--distance:120px}vertical-gallery figure[data-frame]{width:86%}}
+vertical-gallery figure[data-frame][data-distance="2"],vertical-gallery figure[data-frame][data-distance="3"],vertical-gallery figure[data-frame][data-distance="4"]{opacity:0}
+vertical-gallery:not([data-ready]) figure[data-frame]{visibility:hidden;transition:none}
