@@ -1,0 +1,19 @@
+drift-atlas{display:block;width:min(100%,1110px);margin:auto}
+drift-atlas [data-atlas-stage]{position:relative;isolation:isolate;overflow:hidden;height:clamp(306px,43vw,580px);background:#f7f7ee;border:1px solid #dfdfd3;border-radius:14px;touch-action:none;cursor:grab;user-select:none}
+drift-atlas [data-atlas-stage]:active{cursor:grabbing}
+drift-atlas [data-atlas-stage]:focus-visible,drift-atlas button:focus-visible{outline:2px solid #895c3a;outline-offset:-2px}
+drift-atlas [data-atlas-tile]{position:absolute;left:0;top:0;padding:15px;background:none;border:0;cursor:pointer}
+drift-atlas [data-atlas-tile] img{display:block;width:100%;height:100%;border-radius:4px;object-fit:cover;transition:transform .27s cubic-bezier(.24,.72,.24,1),box-shadow .24s;box-shadow:0 1px 3px #354d412d}
+drift-atlas [data-atlas-tile]:hover img{transform:scale(1.17);box-shadow:0 8px 15px #354d4142}
+drift-atlas [data-atlas-controls],drift-atlas [data-atlas-indexes]{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin-top:8px}
+drift-atlas button:not([data-atlas-tile]){background:#fffef5;color:#3b4c40;border:1px solid #dbdfcf;padding:6px 9px;border-radius:40px;font:.68rem ui-monospace,monospace;cursor:pointer}
+drift-atlas dialog{padding:17px;width:min(90vw,435px);max-height:92dvh;margin:auto auto auto clamp(16px,8vw,110px);background:#fffef5;color:#35493b;border:1px solid #dce1cc;border-radius:16px}
+drift-atlas dialog::backdrop{background:#e8edde90}
+drift-atlas dialog header{display:flex;justify-content:flex-end}
+drift-atlas dialog h2{font:400 clamp(1.4rem,4vw,2.5rem)/1 Georgia,serif;letter-spacing:-.06em;margin:8px 0}
+drift-atlas dialog p{margin:8px 0;color:#526657;font-size:.85rem}
+drift-atlas dialog img{width:100%;max-height:53dvh;object-fit:cover;margin-top:15px;}
+.atlas-head{width:min(100%,1110px);margin:auto;padding:32px 0 15px}.atlas-head h1{font:400 clamp(3rem,6vw,6rem)/.88 Georgia,serif;letter-spacing:-.07em;margin:5px 0 12px}.atlas-head p:not(.label){color:#546254}
+.embed .atlas-head{display:none}.embed .atlas-page{width:calc(100% - 20px);padding:8px 0 12px}
+@media(max-width:640px){drift-atlas [data-atlas-tile]{padding:9px}}
+@media(prefers-reduced-motion:reduce){drift-atlas [data-atlas-tile] img{transition:none;transform:none!important}}
